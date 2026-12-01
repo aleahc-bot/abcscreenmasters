@@ -45,7 +45,7 @@ class Component extends DCLogic {
       facts: [{ t: '30+ years', d: 'Of experience' }, { t: 'Licensed GC', d: '#CGC 1536157' }, { t: '1-year warranty', d: 'On workmanship' }, { t: 'Veteran & woman-owned', d: 'Family-run and local' }],
       reasons: ['Experienced builders', 'Licensed general contractor', 'Locally and family-owned', 'Veteran- and woman-owned', 'Very nice, pleasant people to work with'],
       logos: [
-        { src: B('040b8b8d79cdc206e7a966865c9d4acf'), alt: 'NFIB', h: '44px' }, { src: B('ad934017a20587b72574e00cb59e3b44'), alt: 'Sharkhide Metal Protectant', h: '44px' },
+        { src: B('ad934017a20587b72574e00cb59e3b44'), alt: 'Sharkhide Metal Protectant', h: '44px' },
         { src: B('fe9bebce9816fdefe9d821f041f79a8e'), alt: 'Mirage Screen Systems', h: '70px' }, { src: B('0ee609d61bd0d9aa59f857fdc52e4cf8'), alt: 'Fenetex Motorized Screens', h: '44px' },
         { src: B('fbe7d0f5f03d270214ef4d3740968d1b'), alt: 'MaestroShield', h: '44px' }, { src: B('d788404937ea2f191f3d7475a9017459'), alt: 'SunSetter Awnings', h: '56px' }
       ],
