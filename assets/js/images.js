@@ -1,6 +1,5 @@
 window.DC_BLOB_FILES = {
  "00294c339024b451d1020fb6e49727f2": "assets/images/abc-screen-masters-logo.png",
- "040b8b8d79cdc206e7a966865c9d4acf": "assets/images/logo-nfib.png",
  "0ee609d61bd0d9aa59f857fdc52e4cf8": "assets/images/logo-fenetex.png",
  "47f81e3084b913f29feca1fa98445aa2": "assets/images/pool-enclosure-aerial.jpg",
  "4e7806f2521cc9bfe610aed26e4ffddb": "assets/images/finished-pool-enclosure.jpg",
