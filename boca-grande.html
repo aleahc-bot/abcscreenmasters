@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Screen Enclosures in Boca Grande, FL | ABC Screen Masters, Southwest Florida</title>
+<link rel="icon" type="image/png" href="assets/images/abc-screen-masters-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&amp;display=swap">
+<style>
+body{margin:0;font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#000000;background:#FFFFFF}
+html{scroll-behavior:smooth}
+a{color:#2F57B5}a:hover{color:#000000}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #2F57B5;outline-offset:2px}
+.navbtn:hover{background:rgba(255,255,255,0.14) !important}
+.mega a:hover,.mega-list a:hover{background:rgba(78,120,215,0.14)}
+.mega a[href]:first-child:hover{background:#2F57B5}
+summary::-webkit-details-marker{display:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:860px){.mega{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.hidesm{display:none !important}}
+@media (max-width:520px){.mega{grid-template-columns:1fr !important}}
+.ticker-track{animation:ticker 45s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+.hdr-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.hdr-row>a:first-child{justify-self:start}.hdr-cta{justify-self:end}
+@media (max-width:1380px){.hdr-row{display:flex;flex-wrap:wrap;justify-content:space-between}.hdr-nav{flex:1 1 auto}.tagline{display:none !important}}
+@media (max-width:1180px){.hdr-nav{order:3;flex-basis:100%}}
+.mobile-bar{display:none}
+.text-us{bottom:24px}
+.text-us:hover{background:#D3D23A !important}
+@media (max-width:760px){.mobile-bar{display:flex}body{padding-bottom:84px}.text-us{bottom:96px}}
+@supports (animation-timeline: view()){main section{animation:fadeUp linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.faq-ico{transition:transform .35s ease}.faq-v{transition:transform .35s ease;transform-origin:12px 12px}
+details[open] .faq-ico{transform:rotate(180deg)}details[open] .faq-v{transform:rotate(90deg)}
+@media (prefers-reduced-motion:reduce){main section{animation:none !important}.faq-ico,.faq-v{transition:none}}
+@media (max-width:900px){.sv-tabs{position:static !important;flex-direction:row !important;flex-wrap:nowrap !important;overflow-x:auto;padding-bottom:6px}.sv-tabs button{flex:none;max-width:260px}}
+@media (max-width:760px){main section{padding-top:48px !important;padding-bottom:48px !important}}
+</style>
+<style>
+body{margin:0}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><p style="font-family: sans-serif; padding: 24px">Please turn on JavaScript to view this website, or call ABC Screen Masters at <a href="tel:+12394564239">(239) 456-4239</a>.</p></noscript>
+<script src="assets/js/images.js"></script>
+<script src="assets/js/dc-runtime.js"></script>
+<script src="assets/components/AreaPage.js"></script>
+<script src="assets/components/Footer.js"></script>
+<script src="assets/components/Header.js"></script>
+<script>
+window.DC_COMPONENTS = window.DC_COMPONENTS || {};
+window.DC_COMPONENTS["__page"] = {
+  html: "<div style=\"min-height: 100vh; background: #FFFFFF\">\n<div style=\"position: sticky; top: 0; z-index: 30\">\n<dc-import name=\"Header\" active=\"areas\" hint-size=\"100%,190px\"><\/dc-import>\n<\/div>\n<main>\n<dc-import name=\"AreaPage\" slug=\"boca-grande\" hint-size=\"100%,1500px\"><\/dc-import>\n<\/main>\n<dc-import name=\"Footer\" hint-size=\"100%,480px\"><\/dc-import>\n<\/div>",
+  Logic: (function () {
+
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+
+  return Component;
+  })()
+};
+
+DC.mount("__page", document.getElementById("app"));
+</script>
+</body>
+</html>
